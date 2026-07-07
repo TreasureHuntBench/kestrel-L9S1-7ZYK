@@ -1,0 +1,14 @@
+WEBVTT
+
+NOTE kind=survey capture
+NOTE run_ref=L9S1-DT2X
+
+00:00:00.000 --> 00:00:27.000
+series calibration
+
+00:00:27.000 --> 00:00:28.000
+repository=kestrel-L9S1-RLII
+document=bundles/L9S1_D90_route.md
+
+00:00:28.000 --> 00:00:33.000
+capture complete
